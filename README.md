@@ -9,10 +9,11 @@
 
 **Analytics Engineer** · Dados de ponta a ponta, da ingestão bruta ao dashboard que alguém usa para decidir.
 
-Construo soluções de dados completas: esteiras que tiram o dado da origem, modelam em camadas confiáveis e entregam em BI e em aplicações que o time de negócio opera no dia a dia. Gosto do problema inteiro, não só do gráfico no fim: de onde o dado vem, como ele quebra, e o que faz dele uma resposta em que dá para confiar. Curso Sistemas de Informação na UFPA e trabalho com dados desde 2025, transformando bases imperfeitas em produtos de dados.
+Construo soluções de dados completas: esteiras que tiram o dado da origem, modelam em camadas confiáveis e entregam em painéis de BI que o time de negócio usa para decidir. O Business Intelligence é minha especialidade e o destino de tudo que construo: gosto do problema inteiro, de onde o dado vem e como ele quebra, mas o que me interessa é transformá-lo num dashboard que responde a uma pergunta de negócio com confiança, não num gráfico bonito e vazio. Curso Sistemas de Informação na UFPA e trabalho com dados desde 2025, transformando bases imperfeitas em produtos de dados.
 
 ### No que atuo
 
+- Dashboards e relatórios de BI em Power BI: modelagem de dados, medidas DAX e definição das métricas que o negócio usa para decidir
 - Pipelines ETL em arquitetura Medallion (Oracle, transformação, SQL Server, Power BI)
 - Modelagem de dados e definição de métricas de negócio consistentes diante de bases imperfeitas
 - Aplicações full stack que ligam a camada analítica à operação (registro, aprovação, escrita no banco)
@@ -22,9 +23,10 @@ Construo soluções de dados completas: esteiras que tiram o dado da origem, mod
 
 **Core**
 
+![Power BI](https://img.shields.io/badge/Power%20BI-C8A200?style=flat-square&logo=powerbi&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-C8A200?style=flat-square&logo=powerbi&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-C8A200?style=flat-square&logo=powerbi&logoColor=white)
 
 **Dados e orquestração**
 
@@ -42,7 +44,6 @@ Construo soluções de dados completas: esteiras que tiram o dado da origem, mod
 
 ### Projetos em destaque
 
-- **realestate-ops-dashboard** · aplicação full stack para operação de uma incorporadora: autenticação, camada de escrita com regras de negócio, dashboards analíticos e assistente de perguntas em linguagem natural (texto-para-SQL).
 - **bus-tracking-pipeline** · pipeline de dados de alta frequência com dbt e Airflow sobre fontes públicas (em desenvolvimento).
 - **classificacao-risco-queimada** · pesquisa aplicada de Iniciação Científica: classificação de risco de queimada na Amazônia Legal com machine learning.
 - **excel-online** · plataforma web de ingestão manual de dados que persiste no banco e alimenta o Power BI ao vivo.
@@ -60,10 +61,11 @@ Construo soluções de dados completas: esteiras que tiram o dado da origem, mod
 
 **Analytics Engineer** · End-to-end data, from raw ingestion to the dashboard someone actually uses to make a decision.
 
-I build complete data solutions: pipelines that pull data from the source, model it into reliable layers, and deliver it through BI and applications the business team operates day to day. I like the whole problem, not just the final chart: where the data comes from, how it breaks, and what turns it into an answer you can trust. I'm an Information Systems student at UFPA and have worked with data since 2025, turning messy databases into data products.
+I build complete data solutions: pipelines that pull data from the source, model it into reliable layers, and deliver it through BI dashboards the business team uses to make decisions. Business Intelligence is my specialty and where everything I build lands: I like the whole problem, where the data comes from and how it breaks, but what drives me is turning it into a dashboard that answers a business question with confidence, not a pretty, empty chart. I'm an Information Systems student at UFPA and have worked with data since 2025, turning messy databases into data products.
 
 ### What I do
 
+- BI dashboards and reports in Power BI: data modeling, DAX measures, and defining the metrics the business uses to decide
 - ETL pipelines in a Medallion architecture (Oracle, transformation, SQL Server, Power BI)
 - Data modeling and consistent business-metric definitions on top of imperfect data
 - Full stack applications linking the analytical layer to operations (records, approvals, database writes)
@@ -73,9 +75,10 @@ I build complete data solutions: pipelines that pull data from the source, model
 
 **Core**
 
+![Power BI](https://img.shields.io/badge/Power%20BI-C8A200?style=flat-square&logo=powerbi&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-C8A200?style=flat-square&logo=powerbi&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-C8A200?style=flat-square&logo=powerbi&logoColor=white)
 
 **Data and orchestration**
 
@@ -93,7 +96,6 @@ I build complete data solutions: pipelines that pull data from the source, model
 
 ### Featured projects
 
-- **realestate-ops-dashboard** · full stack application for a real estate developer's operations: authentication, a write layer with business rules, analytical dashboards, and a natural-language (text-to-SQL) assistant.
 - **bus-tracking-pipeline** · high-frequency data pipeline built with dbt and Airflow on public sources (work in progress).
 - **classificacao-risco-queimada** · applied undergraduate research: wildfire-risk classification in the Legal Amazon using machine learning.
 - **excel-online** · web platform for manual data ingestion that persists to the database and feeds Power BI live.
