@@ -44,9 +44,11 @@ Construo soluções de dados completas: esteiras que tiram o dado da origem, mod
 
 ### Projetos em destaque
 
-- **bus-tracking-pipeline** · pipeline de dados de alta frequência com dbt e Airflow sobre fontes públicas (em desenvolvimento).
-- **classificacao-risco-queimada** · pesquisa aplicada de Iniciação Científica: classificação de risco de queimada na Amazônia Legal com machine learning.
-- **excel-online** · plataforma web de ingestão manual de dados que persiste no banco e alimenta o Power BI ao vivo.
+- [**claims-reconciliation**](https://github.com/gustavobalbi/claims-reconciliation) · conciliação de cobranças com notas fiscais em Python, com 48 testes automatizados e registro do uso de IA.
+- [**realestate-ops-dashboard**](https://github.com/gustavobalbi/realestate-ops-dashboard) · sistema de vendas imobiliárias em Django, com transações no banco, dashboards e assistente de IA que gera SQL somente de leitura.
+- [**classificacao-de-risco-de-queimada**](https://github.com/gustavobalbi/Classifica-o-de-Risco-de-Queimada) · pesquisa de Iniciação Científica (PIBIC): classificação de risco de queimada na Amazônia Legal com dados reais da NASA e do INPE.
+- [**bus-tracking-pipeline**](https://github.com/gustavobalbi/bus-tracking-pipeline) · posições dos ônibus de São Paulo em Azure SQL, transformadas com dbt (em desenvolvimento).
+- [**excel-online**](https://github.com/gustavobalbi/excel-online) · interface web em React para entrada de dados em planilhas, feita para publicar no banco e no Power BI.
 
 ---
 
@@ -96,6 +98,8 @@ I build complete data solutions: pipelines that pull data from the source, model
 
 ### Featured projects
 
-- **bus-tracking-pipeline** · high-frequency data pipeline built with dbt and Airflow on public sources (work in progress).
-- **classificacao-risco-queimada** · applied undergraduate research: wildfire-risk classification in the Legal Amazon using machine learning.
-- **excel-online** · web platform for manual data ingestion that persists to the database and feeds Power BI live.
+- [**claims-reconciliation**](https://github.com/gustavobalbi/claims-reconciliation) · matches customer claims to invoices in Python, with 48 automated tests and a log of AI use.
+- [**realestate-ops-dashboard**](https://github.com/gustavobalbi/realestate-ops-dashboard) · real estate sales system in Django, with database transactions, dashboards and an AI assistant that writes read-only SQL.
+- [**wildfire-risk-classification**](https://github.com/gustavobalbi/Classifica-o-de-Risco-de-Queimada) · undergraduate research (PIBIC scholarship): wildfire risk in the Legal Amazon using real NASA and INPE data.
+- [**bus-tracking-pipeline**](https://github.com/gustavobalbi/bus-tracking-pipeline) · São Paulo bus positions in Azure SQL, transformed with dbt (work in progress).
+- [**excel-online**](https://github.com/gustavobalbi/excel-online) · React interface for spreadsheet data entry, built to publish to the database and Power BI.
